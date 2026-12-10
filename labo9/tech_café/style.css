@@ -1,0 +1,75 @@
+/* Schrijf hier je CSS. */
+body{
+    font-family: arial, sans-serif;
+    background-color: #f5f0e9;
+    color: #42382e;
+    margin: 0;
+
+}
+
+header{
+    background-color: #563b29;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav{
+    background-color: #79543a;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    margin: 0;
+}
+
+nav ul{
+    list-style-type: none;
+    margin: 0;
+}
+
+nav ul li{
+    display: inline-block;
+    padding: 10px;
+    margin: 0;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0;
+}
+
+nav a:hover{
+    background-color: #986b47;
+    color: white;
+    margin: 0;
+    padding: 10px;
+}
+
+main{
+    width: 460px;
+    border: 2px solid #c9b8a5;
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin: 15px auto 15px auto;
+}
+/*Inzicht vraag: totale horizontale ruimte van de box inclusief margin*/
+/*460px + 2px + 2px + 20px + 20px = 504px*/
+
+main > p{
+    font-style: italic;
+}
+
+h2:after {
+    content: " TOP ";
+    color: #805020;
+}
+
+.status{
+    color: green;
+}
+
+.status, .full{
+    color: red;
+}

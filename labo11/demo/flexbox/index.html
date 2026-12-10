@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Demo Flexbox</title>
+    <style>
+        .box1{background:green;}
+        .box2{background:blue;}
+        .box3{background:magenta;}
+        .box4{background:red;}
+        .box5{background:darkorange;}
+        .box6{background:yellow;}
+
+        .container{
+            display: flex;
+            border: 3px solid black;
+            flex-direction: row;
+            flex-wrap: wrap;
+        }
+
+        .box{
+            font-size: 4em;
+            padding:15px;
+            flex: 1 1 auto; /* SUPER BELANGRIJK, DEFAULT grow - shrink - basis(start-size) */
+            width: 200px;
+        }
+
+        .boxA{
+            font-size: 4em;
+            padding:15px;
+            flex: 1 1 auto; /* SUPER BELANGRIJK, DEFAULT grow - shrink - basis(start-size) */
+            width: 120px;
+        }
+
+        .boxB{
+            font-size: 4em;
+            padding:15px;
+            flex: 5 1 auto;
+            width: 120px;
+        }
+    </style>
+</head>
+<body>
+<div class = "container">
+    <div class = "boxA box1">One</div>
+    <div class = "boxB box2">two</div>
+    <div class = "boxA box3">three</div>
+    <div class = "boxA box4">four</div>
+    <div class = "boxA box5">five</div>
+    <div class = "boxA box6">six</div>
+</div>
+</body>
+</html>
+
